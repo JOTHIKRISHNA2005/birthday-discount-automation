@@ -1,0 +1,204 @@
+/* Container Styling */
+.container {
+  text-align: center;
+  padding: 20px;
+  font-family: "Arial", sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Title Styling */
+h1 {
+  font-size: 32px;
+  color: #201f1f;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+  margin-bottom: 15px;
+}
+
+/* Date Input */
+.date-input {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 2px solid #ff416c;
+  box-shadow: 0px 4px 10px rgba(255, 65, 108, 0.2);
+  margin-bottom: 10px;
+  outline: none;
+}
+
+/* Confirm Button */
+.confirm-button {
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  color: rgb(255, 255, 255);
+  font-size: 18px;
+  font-weight: bold;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0px 4px 10px rgba(255, 65, 108, 0.3);
+  margin-top: 10px;
+  animation: glow 1.5s infinite alternate;
+}
+
+.confirm-button:hover {
+  background: linear-gradient(135deg, #ff4b2b, #ff416c);
+  transform: scale(1.05);
+}
+
+@keyframes glow {
+  from {
+    box-shadow: 0px 4px 10px rgba(255, 65, 108, 0.4);
+  }
+  to {
+    box-shadow: 0px 6px 15px rgba(255, 65, 108, 0.7);
+  }
+}
+
+/* Countdown Styling */
+.countdown {
+  font-size: 20px;
+  color: #000000;
+  font-weight: bold;
+  margin-top: 10px;
+  opacity: 0;
+  animation: fadeIn 1s ease-in-out forwards;
+}
+
+/* Spinning Wheel */
+.wheel {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  border: 8px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: conic-gradient(
+    #ff5733 0% 12.5%,
+    #ffc300 12.5% 25%,
+    #28a745 25% 37.5%,
+    #17a2b8 37.5% 50%,
+    #6f42c1 50% 62.5%,
+    #dc3545 62.5% 75%,
+    #fd7e14 75% 87.5%,
+    #20c997 87.5% 100%
+  );
+  position: relative;
+  margin-top: 20px;
+}
+
+/* Wheel Center */
+.wheel-center {
+  width: 40px;
+  height: 40px;
+  background: rgb(255, 255, 255);
+  border-radius: 50%;
+  position: absolute;
+}
+
+/* Spin Button */
+.spin-button {
+  background: #1e1e1e;
+  color: rgb(255, 255, 255);
+  font-size: 18px;
+  font-weight: bold;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+  margin-top: 10px;
+}
+
+.spin-button:hover {
+  transform: scale(1.1);
+  background: #ff6f00;
+}
+
+/* Prize Result */
+.result {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-top: 10px;
+  opacity: 0;
+  animation: fadeIn 1s ease-in-out forwards;
+}
+
+/* Fade-in Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.auth-container {
+  background: rgb(177, 177, 177);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  width: 300px;
+  text-align: center;
+  margin: auto;
+}
+
+.auth-container h2 {
+  color: #ffffff;
+}
+
+.auth-container input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 2px solid #ffffff;
+  border-radius: 5px;
+}
+
+.auth-button {
+  background: linear-gradient(135deg, #ff9a9e, #ff4b2b);
+  color: rgb(255, 255, 255);
+  font-size: 16px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.auth-button:hover {
+  background: linear-gradient(135deg, #ff9a9e, #ff416c);
+}
+
+.toggle-auth {
+  color: #ff416c;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.toggle-auth:hover {
+  text-decoration: underline;
+}
+
+.logout-button {
+  background: #ffffff;
+  color: rgb(0, 0, 0);
+  font-size: 14px;
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.logout-button:hover {
+  background: #d6dc88;
+}
